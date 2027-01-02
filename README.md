@@ -1,6 +1,6 @@
-# Hello, I'm novak4shard 👋
+# Hello, I'm Anisa Oyelaran 👋
 
-Open-source developer focused on practical tools and clear documentation — keeping it simple. Based in Cicurug.
+Open-source developer focused on practical tools and clear documentation — keeping it simple. Based in Cicurug, Indonesia.
 
 <table>
   <tr>
@@ -13,9 +13,9 @@ Open-source developer focused on practical tools and clear documentation — kee
         <li>🌍 Based in Cicurug</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Java-fb7185?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-fb7185?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/JUnit-fb7185?style=for-the-badge&logoColor=white" alt="JUnit" />
+        <img src="https://img.shields.io/badge/Java-6f90e0?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring%20Boot-6f90e0?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/JUnit-6f90e0?style=for-the-badge&logoColor=white" alt="JUnit" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -27,15 +27,15 @@ Open-source developer focused on practical tools and clear documentation — kee
 
 **Currently**
 
-- 🚀 shipping a small feature every week
-- 🧪 writing the test after the fix
-- 🌙 late-night deploys, carefully
+- 🐛 chasing a bug that only shows up on Fridays
+- 💡 prototyping ideas on weekends
+- ☕ second cup, still the first bug
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/novak4shard?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/novak4shard"><img src="https://img.shields.io/badge/GitHub-@novak4shard-fb7185?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/novak4shard"><img src="https://img.shields.io/badge/GitHub-@novak4shard-6f90e0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Happy you found this page — always happy to pair on something concrete.</sub>
